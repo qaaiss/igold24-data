@@ -3,17 +3,27 @@
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
   "date": "2026-12-08",
   "session": "evening",
-  "published_at": "2026-12-08T17:05:00+03:00",
-  "updated_at": "2026-12-09T05:40:00+03:00",
+  "published_at": "2026-12-08T17:00:00+03:00",
+  "updated_at": "2026-12-09T06:10:00+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": { "sell": 88.80, "buy": null },
-    "21": { "sell": 77.30, "buy": 74.00 },
-    "18": { "sell": 68.40, "buy": null }
+    "24": {
+      "sell": 88.8,
+      "buy": 85.1
+    },
+    "21": {
+      "sell": 77.3,
+      "buy": 74.0
+    },
+    "18": {
+      "sell": 68.4,
+      "buy": 62.9
+    }
   },
   "sources": [
+    "https://www.facebook.com/jjsjo/",
     "https://royanews.com/"
   ]
 }
