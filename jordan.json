@@ -24,6 +24,21 @@
   },
   "sources": [
     "https://www.facebook.com/jjsjo/",
-    "https://royanews.com/"
-  ]
+    "https://royanews.com/",
+    "https://gold-jordan.com/ar"
+  ],
+  "coins": {
+    "rashadi": {
+      "name": "ليرة رشادي",
+      "weight_g": 7,
+      "sell": 546.1,
+      "buy": 518.0
+    },
+    "english": {
+      "name": "ليرة إنجليزي",
+      "weight_g": 8,
+      "sell": 623.4,
+      "buy": 592.0
+    }
+  }
 }
