@@ -2,19 +2,19 @@
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
   "date": "2026-12-09",
-  "session": "morning",
-  "published_at": "2026-12-09T10:20:00+03:00",
-  "updated_at": "2026-12-09T11:21:28+03:00",
+  "session": "evening",
+  "published_at": "2026-12-09T17:40:00+03:00",
+  "updated_at": "2026-12-09T18:01:11+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": {"sell": 88.40, "buy": 84.70},
-    "21": {"sell": 77.00, "buy": 73.60},
-    "18": {"sell": 68.10, "buy": 62.60}
+    "24": {"sell": 89.00, "buy": 85.30},
+    "21": {"sell": 77.50, "buy": 74.20},
+    "18": {"sell": 68.60, "buy": 63.00}
   },
   "sources": [
-    "https://royanews.tv/news/402815",
-    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%85%D9%84%D8%AD%D9%88%D8%B8-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1_802393"
+    "https://royanews.com/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/",
+    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86_802474"
   ]
 }
