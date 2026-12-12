@@ -1,21 +1,25 @@
 {
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "session": "morning",
-  "published_at": "2026-12-10T10:15:00+03:00",
-  "updated_at": "2026-12-10T11:21:39+03:00",
+  "published_at": "2026-12-12T10:15:00+03:00",
+  "updated_at": "2026-12-12T11:21:07+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": {"sell": 89.20, "buy": 85.80},
-    "21": {"sell": 77.60, "buy": 74.30},
-    "18": {"sell": 68.70, "buy": 63.10}
+    "24": {"sell": 87.90, "buy": 84.20},
+    "21": {"sell": 76.50, "buy": 73.20},
+    "18": {"sell": 67.70, "buy": 62.20}
+  },
+  "coins": {
+    "rashadi": {"name": "ليرة رشادي", "weight_g": 7, "sell": 540.50, "buy": 512.40},
+    "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 617.00, "buy": 585.60}
   },
   "sources": [
-    "https://royanews.com/%D8%BA%D8%B1%D8%A7%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%A8%D9%8077-60-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/",
-    "https://www.khaberni.com/news/875110-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86-10-%D9%82%D8%B1%D9%88%D8%B4-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
-    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3_802549"
+    "https://royanews.tv/news/403147",
+    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA_802765",
+    "https://factjo.com/news/154298"
   ]
 }
