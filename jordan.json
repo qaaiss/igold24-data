@@ -1,10 +1,10 @@
 {
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "session": "morning",
-  "published_at": "2026-12-12T10:15:00+03:00",
-  "updated_at": "2026-12-12T11:21:07+03:00",
+  "published_at": "2026-12-13T09:30:00+03:00",
+  "updated_at": "2026-12-13T11:21:25+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
@@ -18,8 +18,7 @@
     "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 617.00, "buy": 585.60}
   },
   "sources": [
-    "https://royanews.tv/news/403147",
-    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA_802765",
-    "https://factjo.com/news/154298"
+    "https://royanews.tv/news/403231",
+    "https://afaqnews.net/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-4/"
   ]
 }
