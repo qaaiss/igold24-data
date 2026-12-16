@@ -2,24 +2,20 @@
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
   "date": "2026-12-16",
-  "session": "morning",
-  "published_at": "2026-12-16T10:00:00+03:00",
-  "updated_at": "2026-12-16T11:21:00+03:00",
+  "session": "evening",
+  "published_at": "2026-12-16T17:00:00+03:00",
+  "updated_at": "2026-12-16T17:21:33+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": {"sell": 86.90, "buy": 83.20},
-    "21": {"sell": 75.60, "buy": 72.30},
-    "18": {"sell": 66.90, "buy": 61.40}
-  },
-  "coins": {
-    "rashadi": {"name": "ليرة رشادي", "weight_g": 7, "sell": 534.20, "buy": 506.10},
-    "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 609.80, "buy": 578.40}
+    "24": {"sell": 85.90, "buy": 82.20},
+    "21": {"sell": 74.80, "buy": 71.40},
+    "18": {"sell": 66.10, "buy": 60.70}
   },
   "sources": [
-    "https://royanews.tv/news/403582",
-    "https://royanews.com/%D8%BA%D8%B1%D8%A7%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%A8%D9%8075-60-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/",
-    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1_803392"
+    "https://royanews.tv/news/403630",
+    "https://royanews.com/%D9%83%D9%85-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%9F-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%B9%D9%86%D8%AF-74/",
+    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86_803483"
   ]
 }
