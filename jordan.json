@@ -1,21 +1,27 @@
 {
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "session": "morning",
-  "published_at": "2026-12-21T10:27:00+03:00",
-  "updated_at": "2026-12-21T11:21:29+03:00",
+  "published_at": "2026-12-22T10:00:00+03:00",
+  "updated_at": "2026-12-22T11:21:36+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": {"sell": 86.20, "buy": 82.50},
-    "21": {"sell": 75.00, "buy": 71.70},
-    "18": {"sell": 66.40, "buy": 60.90}
+    "24": {"sell": 84.80, "buy": 81.10},
+    "21": {"sell": 73.80, "buy": 70.50},
+    "18": {"sell": 65.30, "buy": 59.90}
+  },
+  "coins": {
+    "rashadi": {"name": "ليرة رشادي", "weight_g": 7, "sell": 521.60, "buy": 493.50},
+    "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 595.40, "buy": 564.00}
   },
   "sources": [
-    "https://royanews.com/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9-2/",
-    "https://jo24.net/article/586716",
-    "https://akhbarhayat.com/1276882/75-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%D8%A7-%D8%B3%D8%B9%D8%B1-%D8%BA%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A"
+    "https://royanews.tv/news/404173",
+    "https://alsaa.net/article/660570",
+    "https://jo24.net/article/586816",
+    "https://www.khaberni.com/news/878562",
+    "https://factjo.com/news/155028"
   ]
 }
