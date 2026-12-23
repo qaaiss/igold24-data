@@ -1,25 +1,25 @@
 {
   "country": "JO",
   "source_name": "النقابة العامة لأصحاب محلات تجارة وصياغة الحلي والمجوهرات",
-  "date": "2026-12-22",
-  "session": "evening",
-  "published_at": "2026-12-22T17:01:00+03:00",
-  "updated_at": "2026-12-22T17:41:41+03:00",
+  "date": "2026-12-23",
+  "session": "morning",
+  "published_at": "2026-12-23T10:00:00+03:00",
+  "updated_at": "2026-12-23T11:21:29+03:00",
   "currency": "JOD",
   "unit": "gram",
   "includes_making_charge": false,
   "prices": {
-    "24": {"sell": 84.60, "buy": 80.90},
-    "21": {"sell": 73.60, "buy": 70.30},
-    "18": {"sell": 65.10, "buy": 59.80}
+    "24": {"sell": 84.80, "buy": 81.10},
+    "21": {"sell": 73.80, "buy": 70.50},
+    "18": {"sell": 65.30, "buy": 59.90}
   },
   "coins": {
-    "rashadi": {"name": "ليرة رشادي", "weight_g": 7, "sell": 520.20, "buy": 492.10},
-    "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 593.80, "buy": 562.40}
+    "rashadi": {"name": "ليرة رشادي", "weight_g": 7, "sell": 521.60, "buy": 493.50},
+    "english": {"name": "ليرة إنجليزي", "weight_g": 8, "sell": 595.40, "buy": 564.00}
   },
   "sources": [
-    "https://royanews.tv/news/404222",
-    "https://factjo.com/news/155063",
-    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86_804362"
+    "https://royanews.tv/news/404276",
+    "https://factjo.com/news/155085",
+    "https://alwakeelnews.com/Section_69/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%AD%D9%84%D9%8A/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86_804438"
   ]
 }
